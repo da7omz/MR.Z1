@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الشخصي</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Tahoma", sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #333;
+    }
+    nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      background: #333;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #555;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+    section h2 {
+      margin-bottom: 20px;
+      color: #444;
+      border-right: 5px solid #74ebd5;
+      padding-right: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>أهلاً، أنا MR.Z1</h1>
+    <p>كاتب مقالات وصانع محتوى</p>
+  </header>
+
+  <nav>
+    <a href="#about">من أنا</a>
+    <a href="#articles">مقالاتي</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+
+  <section id="about">
+    <h2>من أنا</h2>
+    <p>مرحباً بك في موقعي الشخصي! أنا MR.Z1، أحب الكتابة وصناعة المحتوى. هنا هتلاقي مقالاتي وأفكاري عن مواضيع مختلفة.</p>
+  </section>
+
+  <section id="articles">
+    <h2>مقالاتي</h2>
+    <article>
+      <h3>الفرحة اللي بتغير حياتنا</h3>
+      <p>الفرحة إحساس ملوش وصف دقيق، هو اللحظة اللي بتحس فيها إن قلبك خفيف، وإن كل حاجة حواليك بقت أسهل وأجمل...</p>
+      <a href="#">اقرأ المزيد</a>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <p>📧 ايميل: example@email.com</p>
+    <p>📱 تليجرام: @MRZ1</p>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
+
+
+---
+
+تحب أضيفلك في الكود قسم روابط سوشيال ميديا (فيسبوك، إنستجرام، يوتيوب...) كأيقونات شكلها احترافي؟
+
